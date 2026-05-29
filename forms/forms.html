@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forms</title>
+    <style>
+      li {
+        padding: 10px 0px;
+      }
+      input {
+        border: none;
+        border-bottom: 2px dotted black;
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Forms in html</h2>
+
+    <h1 style="text-align: center; background-color: pink">
+      Sports Physical Forms
+    </h1>
+    <form>
+      <fieldset>
+        <legend>Athlete Information</legend>
+        <ul>
+          <li>
+            <label for="fname">Name:</label>
+            <input
+              type="text"
+              id="fname"
+              name="fname"
+              placeholder="Enter name"
+            />
+          </li>
+
+          <li>
+            <label for="school">School/Team:</label>
+            <input
+              type="text"
+              id="school"
+              name="school"
+              placeholder="Enter school or team name"
+            />
+          </li>
+          <li>
+            <label for="sport">Sport:</label>
+            <input
+              type="text"
+              id="sport"
+              name="sport"
+              placeholder="Enter sport name"
+            />
+          </li>
+          <li>
+            <label for="pname">Parent/Guardian Name:</label>
+            <input
+              type="text"
+              id="pname"
+              name="pname"
+              placeholder="Enter parent or guardian"
+            />
+          </li>
+          <li>
+            <label for="contact">Contact Number:</label>
+            <input
+              type="text"
+              id="contact"
+              name="contact"
+              placeholder="Enter contact no."
+            />
+          </li>
+        </ul>
+      </fieldset>
+
+      <fieldset>
+        <legend>Medical History for athletes</legend>
+        <ul>
+          <li>
+            <label for="fname">History of concussions</label>
+
+            <input type="radio" id="concussions-yes" name="concussions" />
+            <label for="concussions-yes">Yes</label>
+            <input type="radio" id="concussions-no" name="concussions" />
+            <label for="concussions-no">No</label>
+          </li>
+        </ul>
+      </fieldset>
+
+      <fieldset>
+        <legend>Athlete Information</legend>
+      </fieldset>
+    </form>
+  </body>
+</html>
