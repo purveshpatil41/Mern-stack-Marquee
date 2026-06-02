@@ -1,67 +1,226 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: gilroy, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: gilroy, sans-serif;
 }
 
 /* Top Header */
 
-
 .bg {
-    background-color: rgb(255, 229, 31);
-    border-radius: 20px;
-    color: #333;
+  background-color: rgb(255, 229, 31);
+  border-radius: 20px;
+  color: #333;
 }
 
 .travel-logo {
-    background-color: rgba(208, 207, 194, 0.763);
-    border-radius: 20px;
-    color: #333;
+  background-color: rgba(208, 207, 194, 0.763);
+  border-radius: 20px;
+  color: #333;
 }
 
 /* Search Header */
 .search-header {
-    background-color: #ffffff;
-    border-bottom: 1px solid #e0e0e0;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
 }
 
-
-
 .search-input {
-    border: 2px solid #ddd;
-    border-radius: 4px;
-    padding: 12px 16px;
-    font-size: 14px;
-    color: #333;
-    background-color: #f5f5f5;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  padding: 12px 16px;
+  font-size: 14px;
+  color: #333;
+  background-color: #f5f5f5;
 }
 
 .search-input::placeholder {
-    color: #999;
+  color: #999;
 }
 
 .search-input:focus {
-    outline: none;
-    border-color: #1976D2;
-    background-color: #fff;
+  outline: none;
+  border-color: #1976d2;
+  background-color: #fff;
 }
 
 /* Header Options */
 .header-option {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    font-size: 14px;
-    color: #333;
-    cursor: pointer;
-    white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  white-space: nowrap;
 }
 
 .header-option i {
-    font-size: 18px;
+  font-size: 18px;
 }
 
 .header-option:hover {
-    color: #1976D2;
+  color: #1976d2;
 }
+/* Categories Section */
+
+.categories-section {
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+  padding: 12px 0;
+}
+
+.categories-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.category-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  padding: 8px 12px;
+  transition: 0.3s;
+}
+
+.category-item img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.category-item p {
+  margin-top: 6px;
+  font-size: 14px;
+  margin-bottom: 0;
+  font-weight: 500;
+}
+
+/* Hover effect */
+.category-item:hover {
+  color: #1976d2;
+}
+
+/* Active tab */
+.category-item.active {
+  border-bottom: 3px solid #1976d2;
+}
+/* Home Decor Section */
+
+.home-decor-section {
+  padding: 30px 0;
+  background-color: #f1f3f6;
+}
+
+/* Top Section */
+
+.section-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.section-top h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 0;
+}
+
+/* Arrow Button */
+
+.arrow-btn {
+  width: 40px;
+  height: 40px;
+  background-color: rgb(255, 229, 31);
+  color: rgb(0, 0, 0);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* Cards Wrapper */
+
+.cards-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  overflow-x: auto;
+}
+
+/* Single Card */
+
+.home-decor-card {
+  min-width: 220px;
+  background-color: white;
+
+  border-radius: 10px;
+
+  padding: 20px;
+
+  text-align: center;
+
+  transition: 0.3s;
+
+  cursor: pointer;
+}
+
+/* Hover Effect */
+
+.home-decor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Card Image */
+
+.home-decor-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+}
+
+/* Product Name */
+
+.product-name {
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+/* Offer Text */
+
+.offer-text {
+  color: green;
+  font-weight: 600;
+}
+
+/* spotlight img */
+.spotlight-img {
+  border-radius: 20px;
+}
+
+footer {
+  background-color: #333;
+  color: #f1f3f6;
+}
+.social-icon a i {
+  padding: 8px 0px;
+}
+.row .col-2 ul li {
+  list-style: none;
+  margin-left: -30px;
+}
+.row .col-2 h5 {
+  color: #999;
+  margin-bottom: 18px;
+}
+
